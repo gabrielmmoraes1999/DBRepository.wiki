@@ -3,6 +3,8 @@
 ## Conexão com banco
 Iniciar uma ou mais conexões com o banco
 
+`Importante:` Realizar a importação da JDBC do banco de dados.
+
 ```java
 import br.com.onges.database.DataBase;
 
