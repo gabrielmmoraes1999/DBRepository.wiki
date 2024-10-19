@@ -22,7 +22,6 @@ public class Produto {
     @Column(name = "NOME")
     private String nome;
 
-
     @Column(name = "VALOR")
     private java.math.BigDecimal valor;
 
