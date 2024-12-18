@@ -8,9 +8,9 @@ Anotações necessárias para criar uma entidade:
 ```java
 package entity;
 
-import br.com.onges.database.annotation.Column;
-import br.com.onges.database.annotation.PrimaryKey;
-import br.com.onges.database.annotation.Table;
+import io.github.gabrielmmoraes1999.db.annotation.Column;
+import io.github.gabrielmmoraes1999.db.annotation.PrimaryKey;
+import io.github.gabrielmmoraes1999.db.annotation.Table;
 
 @Table(name = "PRODUTO")
 public class Produto {
