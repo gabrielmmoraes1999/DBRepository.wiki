@@ -5,7 +5,7 @@ Iniciar uma ou mais conexões com o banco
 `Importante:` Realizar a importação da JDBC do banco de dados.
 
 ```java
-import br.com.onges.database.DataBase;
+import io.github.gabrielmmoraes1999.db.DataBase;
 
 import java.sql.Connection;
 import java.sql.SQLException;
