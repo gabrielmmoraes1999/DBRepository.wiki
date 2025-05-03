@@ -12,7 +12,7 @@ import java.util.Map;
 
 public interface ProdutoRepository extends DBRepository<Produto, Integer> {
 
-    List<Produto> findByIdEmpresa(Integer idProduto);
+    List<Produto> findByIdProduto(Integer idProduto);
 
     @Query(entity = false, value = "SELECT ID_PRODUTO FROM PRODUTO")
     List<Integer> findListId();
